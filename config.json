@@ -1,0 +1,11 @@
+{
+    "line_token": "YOUR_LINE_NOTIFY_TOKEN",
+    "check_interval_minutes": 180,
+    "items": [
+        {
+            "asin": "479812670X",
+            "name": "Effective Java",
+            "target_price": 4000
+        }
+    ]
+}
