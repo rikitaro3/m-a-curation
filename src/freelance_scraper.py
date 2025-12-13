@@ -15,8 +15,8 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.114 Safari/537.36",
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8"
 }
-OUTPUT_CSV = "freelance_requests.csv"
-OUTPUT_MD = "freelance_report.md"
+OUTPUT_CSV = "data/freelance_requests.csv"
+OUTPUT_MD = "data/freelance_report.md"
 
 def fetch_html(url):
     print(f"Fetching: {url}")

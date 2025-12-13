@@ -103,4 +103,4 @@ def analyze_report(filename):
         print(f"- {t}")
 
 if __name__ == "__main__":
-    analyze_report("freelance_report.md")
+    analyze_report("data/freelance_report.md")

@@ -16,7 +16,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.114 Safari/537.36"
 }
 
-OUTPUT_FILE = "rakkoma_data.csv"
+OUTPUT_FILE = "data/rakkoma_data.csv"
 
 def get_category(icon_class_list):
     if "fa-desktop" in icon_class_list:

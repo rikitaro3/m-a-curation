@@ -12,8 +12,7 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
-CONFIG_FILE = "config.json"
-HISTORY_FILE = "price_history.csv"
+HISTORY_FILE = "data/price_history.csv"
 
 def load_config():
     if not os.path.exists(CONFIG_FILE):
@@ -91,7 +90,7 @@ def check_amazon_item(driver, item):
         
         if not price:
             print(f"  Failed to find price. Saving debug screenshot...")
-            driver.save_screenshot(f"debug_{asin}.png")
+            driver.save_screenshot(f"data/debug_{asin}.png")
             
             # Simple check for captcha
             if "Robot Check" in driver.title or "ロボット" in driver.title:
